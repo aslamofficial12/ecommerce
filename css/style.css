@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Professional Blue-Purple Gradient */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 380px; /* Slightly slimmer for a classy look */
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* LOGO STYLING */
+.login-logo {
+    width: 140px; /* Perfect size for the box */
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.login-box h2 {
+    margin-bottom: 25px;
+    color: #333;
+    font-weight: 600;
+    font-size: 24px;
+    text-transform: uppercase; /* Makes it look like a brand header */
+    letter-spacing: 1px;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #f9f9f9;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #764ba2;
+    background-color: #fff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(118, 75, 162, 0.2);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1e7e34; /* Your Green */
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #155724;
+    transform: translateY(-2px);
+}
+
+/* Forgot Password Link */
+.extra-links {
+    margin-top: 15px;
+}
+
+.extra-links a {
+    color: #666;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.extra-links a:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
